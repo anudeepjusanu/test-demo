@@ -1,0 +1,19 @@
+# Flask web framework
+Flask==2.3.3
+flask-cors==4.0.0
+
+# YouTube download
+yt-dlp==2023.10.13
+
+# Audio processing
+pydub==0.25.1
+
+# Speech recognition
+SpeechRecognition==3.10.0
+
+# Additional dependencies
+python-dotenv==1.0.0
+requests==2.31.0
+
+# Optional: for better audio processing
+# ffmpeg-python==0.2.0
